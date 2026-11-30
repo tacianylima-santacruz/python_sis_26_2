@@ -22,9 +22,9 @@ Quem concluir **todos os 3 questionários** dentro do prazo garantirá **+1,0 po
 
 | Questionário | Conteúdo Abordado | Link de Acesso | 
 | ----- | ----- | ----- | 
-| **Questionário 01** | Manipulação de Arquivos (`.txt`), Tratamento de Erros (`try/except`) e Arquivos Estruturados (`CSV`, `JSON`, `XML`) | [Acessar Questionário 01] (https://forms.gle/GyxarvM7fWt6baudA) | 
-| **Questionário 02** | Bibliotecas, Padrão PEP 8 e Automação de Planilhas (`openpyxl`) | [Acessar Questionário 02] | (https://forms.gle/Zwk5VfXXwMYCv9kGA)
-| **Questionário 03** | Análise de Dados (`pandas`), Visualização (`matplotlib`) e Consumo de APIs (`requests` / SecOps) | [Acessar Questionário 03] (https://forms.gle/684avqY4Cox9Wejh9) | 
+| **Questionário 01** | Manipulação de Arquivos (`.txt`), Tratamento de Erros (`try/except`) e Arquivos Estruturados (`CSV`, `JSON`, `XML`) | (https://forms.gle/GyxarvM7fWt6baudA) | 
+| **Questionário 02** | Bibliotecas, Padrão PEP 8 e Automação de Planilhas (`openpyxl`) | (https://forms.gle/Zwk5VfXXwMYCv9kGA) | 
+| **Questionário 03** | Análise de Dados (`pandas`), Visualização (`matplotlib`) e Consumo de APIs (`requests` / SecOps) |  (https://forms.gle/684avqY4Cox9Wejh9) | 
 
 ## 💡 Dica de Estudo
 
