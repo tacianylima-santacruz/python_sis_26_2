@@ -11,15 +11,8 @@ print(controle_servidores - 5)
 print(controle_servidores + 5)
 
 def gerenciar_conexoes():
-    conexao_interna = 5
+    conexao_interna = 0
     def derrubar_conexao():
         nonlocal conexao_interna
         conexao_interna -= 1
-    derrubar_conexao()
-    derrubar_conexao()
-    print(f"Conexões restantes: {conexao_interna}")
 
-gerenciar_conexoes()
-
-alterar_cota = lambda cota, ajuste: cota + ajuste
-print(f"Nova cota: {alterar_cota(100, 50)} GB")
